@@ -1,0 +1,45 @@
+## Visual Studio и .NET
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.vshost.*
+*.vspscc
+*.vssscc
+_ReSharper.*/
+*.resharper
+[Tt]est[Rr]esult*
+[Bb]uild[Ll]og.*
+
+## Файлы сборки
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.log
+*.tmp
+
+## База данных Access - ВАЖНО!
+# Если хотите загрузить БД в репозиторий - ЗАКОММЕНТИРУЙТЕ следующие 2 строки
+# Если НЕ хотите загружать БД - ОСТАВЬТЕ как есть
+#*.accdb
+#*.ldb
+
+## Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Пользовательские настройки
+*.userprefs
+
+## Файлы резервных копий
+*.bak
+*.tmp
+~*
+*.swp
